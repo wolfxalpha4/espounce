@@ -4,9 +4,7 @@ A native **J2ME MIDlet emulator** running the authentic Nokia Bounce (`Bounce.ja
 
 ---
 
-## 🎮 Hardware & Wiring
-
-Matching the proven wiring from `esp32s3_mjpeg_player` and `ESPLama`:
+## Hardware & Wiring
 
 ### 1. ST7735 SPI Display (128x160 BlackTab)
 | ST7735 Pin | ESP32-S3 GPIO | Description |
@@ -31,7 +29,7 @@ Matching the proven wiring from `esp32s3_mjpeg_player` and `ESPLama`:
 
 ---
 
-## 🕹️ Control Mapping
+## Control Mapping
 
 | Action | Control | Function |
 |---|---|---|
@@ -44,7 +42,7 @@ Matching the proven wiring from `esp32s3_mjpeg_player` and `ESPLama`:
 
 ---
 
-## ⚡ How to Flash
+## How to Flash
 
 From the project root:
 ```bash
