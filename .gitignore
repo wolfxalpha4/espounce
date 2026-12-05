@@ -1,0 +1,8 @@
+.pio/
+.vscode/
+*.o
+*.d
+*.elf
+*.bin
+*.map
+.DS_Store
